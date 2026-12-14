@@ -1,0 +1,10 @@
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+_autosave-*
+.pio/
+.vscode/
+*.blend1
+.DS_Store
+Thumbs.db
